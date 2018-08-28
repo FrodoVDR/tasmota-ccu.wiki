@@ -18,7 +18,7 @@ Das Skript habe ich bei mir nun umbenannt, aus espurna wurde sonoff.
 Daraus ergibt sich in der CCU folgende Parametrisierung:
 
 Geräteparameter:
-PARAM1 /usr/local/addons/cuxd/user/sonoff.sh
+`PARAM1 /usr/local/addons/cuxd/user/sonoff.sh`
 
 Kanalparameter (espurna):
 `SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -a $_C2$ -o 0`
