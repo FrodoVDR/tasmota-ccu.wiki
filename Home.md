@@ -21,27 +21,27 @@ Geräteparameter:
 `PARAM1 /usr/local/addons/cuxd/user/sonoff.sh`
 
 Kanalparameter (espurna):
-`SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -a $_C2$ -o 0`
-`SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -a $_C2$ -o 1`
-`SWITCH|CH_PARAM1: 192.168.0.34`
-`SWITCH|CH_PARAM2 : 978CA2E6EBEEAAD0`
-`SWITCH|TIMER_PRESET: 60`
-`SWITCH|CMD_TIMER: $_P1$ -f switch-th -c $CHANNEL$ -i $_C1$ -a $_C2$`
+* SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -a $_C2$ -o 0
+* SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -a $_C2$ -o 1
+* SWITCH|CH_PARAM1: 192.168.0.34
+* SWITCH|CH_PARAM2 : 978CA2E6EBEEAAD0
+* SWITCH|TIMER_PRESET: 60
+* SWITCH|CMD_TIMER: $_P1$ -f switch-th -c $CHANNEL$ -i $_C1$ -a $_C2$
 
 Kanalparameter (tasmota mit Passwort im WebIf):
-`SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$ -o 0`
-`SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$ -o 1`
-`SWITCH|CH_PARAM1: 192.168.0.34`
-`SWITCH|CH_PARAM2 : user`
-`SWITCH|CH_PARAM3 : password`
-`SWITCH|TIMER_PRESET: 60`
-`SWITCH|CMD_TIMER: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$`
+* SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$ -o 0
+* SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$ -o 1
+* SWITCH|CH_PARAM1: 192.168.0.3
+* SWITCH|CH_PARAM2 : user
+* SWITCH|CH_PARAM3 : password
+* SWITCH|TIMER_PRESET: 60
+* SWITCH|CMD_TIMER: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -u $_C2$ -p $_C3$
 
 Kanalparameter (tasmota ohne Passwort im WebIf):
-`SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -o 0`
-`SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -o 1`
-`SWITCH|CH_PARAM1: 192.168.0.34`
-`SWITCH|CH_PARAM2 : user`
-`SWITCH|CH_PARAM3 : password`
-`SWITCH|TIMER_PRESET: 60`
-`SWITCH|CMD_TIMER: $_P1$ -f switch -c $CHANNEL$ -i $_C1$`
+* SWITCH|CMD_SHORT: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -o 0
+* SWITCH|CMD_LONG: $_P1$ -f switch -c $CHANNEL$ -i $_C1$ -o 1
+* SWITCH|CH_PARAM1: 192.168.0.34
+* SWITCH|CH_PARAM2 : user
+* SWITCH|CH_PARAM3 : password
+* SWITCH|TIMER_PRESET: 60
+* SWITCH|CMD_TIMER: $_P1$ -f switch -c $CHANNEL$ -i $_C1$
